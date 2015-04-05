@@ -1,4 +1,4 @@
-#Google Homepage/Searchpage Syntax Examples
+##Google Homepage/Searchpage Syntax Examples
 
 `$g("#gbar"); // Grab the links bar`
 
